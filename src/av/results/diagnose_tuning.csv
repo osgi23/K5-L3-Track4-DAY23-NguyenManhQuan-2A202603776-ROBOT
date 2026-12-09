@@ -1,0 +1,5 @@
+seed,split,density,id_changes,swap_0gap,gap_2_10,gap_11plus,bike,car_bus,pair_bikes,after_occlusion,lost_tracks
+767819,tuning,normal,15,5,4,6,5,10,3,7,393
+505941,tuning,normal,14,8,4,2,12,2,6,3,380
+675889,tuning,normal,10,4,2,4,6,4,3,2,350
+293776,tuning,normal,20,8,6,6,16,4,11,8,524
